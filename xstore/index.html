@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XSTORE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+      .btn-fill-black:hover .fill-bg {
+        height: 100%;
+      }
+      .btn-fill-black .fill-bg {
+        transition: height 0.3s ease-in-out;
+      }
+      .btn-fill-black:hover .relative.z-10 {
+        color: #fff;
+      }
+    </style>
+</head>
+<body class="bg-white">
+
+  
+   <header class="w-full shadow-sm fixed top-0 left-0 w-full z-50 bg-white bg-white/70 backdrop-blur-md">
+  <div class="flex items-center justify-between px-2 py-4">
+      
+      
+      <a href="#" class="flex items-center text-2xl font-bold">
+        <span class="text-blue-600">X</span><span class="text-gray-900">STORE</span>
+      </a>
+
+      
+      <nav class="hidden md:flex items-center space-x-8 text-gray-700 font-medium">
+        <a href="./public/cart.html" class="hover:text-blue-600">Elements</a>
+        <a href="./public/shop.html" class="hover:text-blue-600">Shop</a>
+        <a href="./public/order.html" class="hover:text-blue-600">Track Order</a>
+        <a href="./public/blog.html" class="hover:text-blue-600">Blog</a>
+        <a href="./public/about.html" class="hover:text-blue-600">About us</a>
+        <a href="./public/ about_us.html" class="hover:text-blue-600">Contacts</a>
+        <i class="ri-search-line text-lg cursor-pointer hover:text-blue-600"></i>
+      </nav>
+
+      
+      <div class="flex items-center space-x-5 text-gray-700">
+  <i class="ri-refresh-line text-xl cursor-pointer hover:text-blue-600"></i>
+  <i class="ri-heart-line text-xl cursor-pointer hover:text-blue-600"></i>
+
+
+  <i id="openLogin" class="ri-user-line text-xl cursor-pointer hover:text-blue-600"></i>
+  <span id="openLoginText" class="cursor-pointer hover:text-blue-600">Sign In</span>
+
+  <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-full flex items-center gap-2 font-medium">
+    <i class="ri-shopping-basket-line"></i> Cart $0.00
+  </a>
+</div>
+
+  </header>
+
+  <section class="rounded-2xl flex flex-col md:flex-row items-center justify-between px-2 py-12 mt-10 bg-[url('https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/Image-4-min.jpeg')] bg-cover bg-center min-h-[600px] md:min-h-[560px]">
+    
+    
+    <div class="max-w-xl space-y-5">
+    <p class="text-sm tracking-widest text-gray-500 fade-up-delay">THE NEXT GENERATION</p>
+    <h1 class="text-4xl md:text-5xl font-bold leading-tight fade-up">
+        Innovation That <br>
+  <span class="bg-black text-white px-1 fade-up-delay-2">Changed The World</span>
+      </h1>
+    <p class="text-gray-500 fade-up-delay">
+        Get instant alerts for anyone who approaches, even if they don’t press the headphone.
+      </p>
+
+      
+  <a href="#"
+     class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-blue-600 text-white font-semibold shadow-md hover:bg-black transition">
+        <i class="ri-shopping-cart-2-line"></i>
+        Buy Now - $320
+      </a>
+    </div>
+
+  
+  </section>
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-2">
+    
+    
+  <div class="bg-gray-50 rounded-2xl p-6 flex flex-col items-center text-center shadow-sm">
+      <h3 class="text-xl font-semibold">Computer & PC</h3>
+      <p class="text-gray-500 text-xs tracking-widest mt-1">6 PRODUCTS</p>
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/1-min.jpeg" alt="Computer" class="w-88 mt-6 transition-transform duration-300 hover:scale-110">
+    </div>
+
+    
+  <div class="bg-gray-50 rounded-2xl p-6 flex flex-col items-center text-center shadow-sm">
+      <h3 class="text-xl font-semibold">Smart Gadgets</h3>
+      <p class="text-gray-500 text-xs tracking-widest mt-1">2 PRODUCTS</p>
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/2-min.jpeg" alt="Gadgets" class="w-88 mt-6 transition-transform duration-300 hover:scale-110">
+    </div>
+
+    
+  <div class="bg-gray-50 rounded-2xl p-6 flex flex-col items-center text-center shadow-sm">
+      <h3 class="text-xl font-semibold">TV & Monitors</h3>
+      <p class="text-gray-500 text-xs tracking-widest mt-1">5 PRODUCTS</p>
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/4-min.jpeg" alt="TV" class="w-88 mt-6 transition-transform duration-300 hover:scale-110">
+    </div>
+
+    
+  <div class="bg-gray-50 rounded-2xl p-6 flex flex-col items-center text-center shadow-sm">
+      <h3 class="text-xl font-semibold">Wearable Items</h3>
+      <p class="text-gray-500 text-xs tracking-widest mt-1">9 PRODUCTS</p>
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/3-min.jpeg" alt="Wearable" class="w- mt-6 transition-transform duration-300 hover:scale-110">
+    </div>
+
+  </section>
+
+ <section class="bg-white rounded-2xl shadow p-2 md:flex items-center gap-8">
+    
+    
+    <div class="relative w-full md:w-1/2">
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/Pin-Banner-1.jpeg" alt="Products" class="rounded-lg w-full object-cover transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+      
+      
+      <button class="absolute top-10 left-10 bg-white rounded-full shadow w-8 h-8 flex items-center justify-center">+</button>
+      <button class="absolute bottom-20 left-20 bg-white rounded-full shadow w-8 h-8 flex items-center justify-center">+</button>
+      <button class="absolute top-16 right-32 bg-white rounded-full shadow w-8 h-8 flex items-center justify-center">+</button>
+      <button class="absolute bottom-16 right-24 bg-white rounded-full shadow w-8 h-8 flex items-center justify-center">+</button>
+    </div>
+
+    
+    <div class="w-full md:w-1/2 space-y-5">
+      <p class="text-xs uppercase tracking-widest text-gray-500">Xstore Elementor Minimal Electronics Demo</p>
+      
+      <h1 class="text-3xl font-bold text-gray-900 leading-snug">
+        Lookout Smart products here, <br> there, everywhere.
+      </h1>
+      
+      <div class="w-16 h-0.5 bg-blue-600"></div>
+      
+      <p class="text-gray-600">
+        Save when you shop the Best Buy Outlet for clearance, open-box, refurbished and pre-owned items save more with coupons and 70% off. Super value deals 2022.
+      </p>
+      
+      <a href="#" class="relative inline-block bg-blue-600 text-white font-semibold px-6 py-3 rounded-full overflow-hidden transition btn-fill-black">
+        <span class="relative z-10">View All Products</span>
+        <span class="fill-bg absolute left-0 bottom-0 w-full h-0 bg-black"></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="py-12 px-2">
+  
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-gray-900">Shop Our Trending Items</h2>
+      <div class="w-24 h-0.5 bg-blue-600 mx-auto mt-3"></div>
+    </div>
+
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      
+      <div class="relative group bg-white p-4 rounded-2xl shadow hover:shadow-lg transition">
+        <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/3_3-1-768x768.jpeg" class="w-full h-52 object-contain" alt="Product">
+        
+        
+        <div class="absolute right-4 top-10 flex flex-col gap-3 opacity-0 group-hover:opacity-100 transition">
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-shopping-cart-2-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-heart-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-refresh-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-eye-line"></i></button>
+        </div>
+
+        
+        <div class="mt-4">
+          <p class="text-sm text-gray-500">Computer & PC</p>
+          <h3 class="font-semibold text-gray-800">Olufsen 17 Wireless Bluetooth Portable Speaker</h3>
+          <div class="flex items-center text-yellow-400 my-1">
+            ★★★★☆
+          </div>
+          <p>
+            <span class="line-through text-gray-400">$300.00</span>
+            <span class="text-blue-600 font-semibold ml-2">$275.50</span>
+          </p>
+        </div>
+      </div>
+
+      
+      <div class="relative group bg-white p-4 rounded-2xl shadow hover:shadow-lg transition">
+        <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/7_2-1-768x768.jpeg" class="w-full h-52 object-contain" alt="Product">
+        <div class="absolute right-4 top-10 flex flex-col gap-3 opacity-0 group-hover:opacity-100 transition">
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-shopping-cart-2-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-heart-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-refresh-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-eye-line"></i></button>
+        </div>
+        <div class="mt-4">
+          <p class="text-sm text-gray-500">Computer & PC</p>
+          <h3 class="font-semibold text-gray-800">Hi-Resolution Bluetooth 4.0 Wireless Speakers</h3>
+          <div class="flex items-center text-yellow-400 my-1">★★★★★</div>
+          <p class="text-gray-900 font-semibold">$320.00</p>
+        </div>
+      </div>
+
+      
+      <div class="relative group bg-white p-4 rounded-2xl shadow hover:shadow-lg transition">
+        <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/11_1-1-768x768.jpeg" class="w-full h-52 object-contain" alt="Product">
+        <div class="absolute right-4 top-10 flex flex-col gap-3 opacity-0 group-hover:opacity-100 transition">
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-shopping-cart-2-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-heart-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-refresh-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-eye-line"></i></button>
+        </div>
+        <div class="mt-4">
+          <p class="text-sm text-gray-500">TV & Monitors</p>
+          <h3 class="font-semibold text-gray-800">SmartThing Indoor 1080p Bluetooth Headphones</h3>
+          <div class="flex items-center text-yellow-400 my-1">★★★★★</div>
+          <p class="text-gray-900 font-semibold">$149.00</p>
+        </div>
+      </div>
+
+      
+      <div class="relative group bg-white p-4 rounded-2xl shadow hover:shadow-lg transition">
+        <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/13_1-1-768x768.jpeg" class="w-full h-52 object-contain" alt="Product">
+        <div class="absolute right-4 top-10 flex flex-col gap-3 opacity-0 group-hover:opacity-100 transition">
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-shopping-cart-2-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-heart-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-refresh-line"></i></button>
+          <button class="bg-black text-white rounded-full p-2"><i class="ri-eye-line"></i></button>
+        </div>
+        <div class="mt-4">
+          <p class="text-sm text-gray-500">Computer & PC</p>
+          <h3 class="font-semibold text-gray-800">Special Editions Wireless Controller Lunar White</h3>
+          <div class="flex items-center text-yellow-400 my-1">★★★★★</div>
+          <p class="text-gray-900 font-semibold">$639.00</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="py-14 px-2 grid md:grid-cols-2 gap-10">
+    
+  
+  <div class="relative rounded-3xl overflow-hidden group">
+    <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/1123.jpeg" 
+         alt="Smart Watch" 
+         class="w-full h-80 object-cover group-hover:scale-105 transition duration-500">
+    
+    
+    <div class="absolute inset-0 bg-black/40 flex items-center">
+  <div class="p-8 text-white max-w-md">
+        <p class="text-xs uppercase tracking-widest mb-2">New Wearable Gadget</p>
+        <h2 class="text-2xl font-bold leading-snug mb-4">
+          Smart Watch-Z2 Pro with Voice Controls
+        </h2>
+        <a href="#"
+           class="inline-block bg-blue-600 hover:bg-black transition px-6 py-2 rounded-full font-semibold shadow opacity-0 group-hover:opacity-100">
+          Purchase Now
+        </a>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="relative rounded-3xl overflow-hidden group">
+    <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/234.jpeg" 
+         alt="Smart Home Gadget" 
+         class="w-full h-80 object-cover group-hover:scale-105 transition duration-500">
+    
+    
+    <div class="absolute inset-0 bg-black/40 flex items-center">
+  <div class="p-8 text-white max-w-md">
+        <p class="text-xs uppercase tracking-widest mb-2">Free Shipping Available</p>
+        <h2 class="text-2xl font-bold leading-snug mb-4">
+          Smart Home Gadget with 50% Discount
+        </h2>
+        <a href="#"
+           class="inline-block bg-blue-600 hover:bg-black transition px-6 py-2 rounded-full font-semibold shadow opacity-0 group-hover:opacity-100">
+          See Collection
+        </a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section class="px-2 py-16 rounded-3xl shadow relative overflow-hidden">
+  <div class="absolute inset-0 bg-[url('https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/Pin-Banner-1.jpeg')] bg-cover bg-center"></div>
+  <div class="absolute inset-0 bg-white/80"></div>
+  <div class="relative z-10">
+  <div class="grid md:grid-cols-2 gap-10 items-center">
+
+      
+      <div>
+        <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">
+          Client’s Testimonials
+        </p>
+        <h2 class="text-3xl font-bold text-gray-900 leading-snug mb-4">
+          5K+ Satisfied Customers Let’s Look Reviews
+        </h2>
+        <div class="w-16 h-0.5 bg-blue-600 mb-6"></div>
+        <p class="text-gray-600 mb-6">
+          Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed nonumy eirmod tempor invidunt ut labore rem ipsum dolor sit amet, consetetur sadipscing elitr.
+        </p>
+        <a href="#" class="text-blue-600 font-medium flex items-center gap-1 hover:underline">
+          View All Reviews <i class="ri-arrow-right-line"></i>
+        </a>
+      </div>
+
+      
+      <div>
+  <div class="bg-white rounded-2xl shadow p-6 transition-transform duration-500 hover:rotate-[-6deg] hover:scale-105 hover:skew-x-3" id="testimonial-card">
+          <div class="flex items-start gap-4">
+            <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/Avatar-4.jpeg" alt="Client" class="w-14 h-14 rounded-full object-cover">
+            <div>
+              <div class="text-gray-600 mb-2 italic inline-block transition-transform duration-500">
+                <p>This is by far the best theme on Themeforest. It adapts to a lot of the plugins, and the customer support is great. I really love this theme! Thanks 8theme.</p>
+              </div>
+              <div class="flex items-center text-yellow-400 text-lg mb-2">
+                ★★★★★
+              </div>
+              <p class="font-bold text-gray-900">JUDITH MCKINNEY</p>
+              <p class="text-gray-500 text-sm">Seychelles</p>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="flex justify-center gap-4 mt-6">
+          <button class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-300 hover:bg-gray-100 transition">
+            <i class="ri-arrow-left-line text-lg"></i>
+          </button>
+          <button class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-300 hover:bg-gray-100 transition">
+            <i class="ri-arrow-right-line text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="px-2 py-16">
+    
+    <div class="text-center mb-10">
+  <h2 class="text-3xl font-bold text-gray-900 transition duration-300 hover:scale-105 inline-block cursor-pointer">Top Popular Articals</h2>
+      <div class="w-24 h-0.5 bg-blue-600 mx-auto mt-3"></div>
+    </div>
+
+    
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      
+      <div class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
+        <div class="relative">
+          <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/Image_3-600x360.jpeg" alt="VR" class="w-full h-72 object-cover transition-transform duration-300 hover:scale-110">
+          
+          <div class="absolute top-4 left-4 bg-white text-center px-3 py-1 rounded-full shadow">
+            <p class="text-xs font-semibold">20<br>Jan</p>
+          </div>
+          
+          <button class="absolute left-4 bottom-4 w-10 h-10 rounded-full flex items-center justify-center bg-white shadow">
+            <i class="ri-arrow-left-line"></i>
+          </button>
+          
+          <span class="absolute bottom-4 left-16 bg-black text-white text-xs px-3 py-1 rounded">Controllers</span>
+        </div>
+        <div class="p-5">
+          <h3 class="font-semibold text-gray-900 mb-2">Julie Schuster The Future Of Home Design</h3>
+          <a href="#" class="text-blue-600 text-sm font-medium flex items-center gap-1 hover:underline">
+            Continue Reading <i class="ri-arrow-right-line"></i>
+          </a>
+          <div class="flex items-center justify-between text-xs text-gray-500 mt-4 border-t pt-3">
+            <span>by Rose Tyler</span>
+            <span class="flex items-center gap-2">
+              <i class="ri-calendar-line"></i> January 20, 2022
+              <i class="ri-chat-3-line ml-2"></i> 0
+            </span>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
+        <div class="relative">
+          <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/Image_10-600x360.jpeg" alt="Voice Assistants" class="w-full h-72 object-cover transition-transform duration-300 hover:scale-110">
+          
+          <div class="absolute top-4 left-4 bg-white text-center px-3 py-1 rounded-full shadow">
+            <p class="text-xs font-semibold">06<br>Mar</p>
+          </div>
+          
+          <span class="absolute bottom-4 left-4 bg-black text-white text-xs px-3 py-1 rounded">Appliances</span>
+        </div>
+        <div class="p-5">
+          <h3 class="font-semibold text-gray-900 mb-2">Podcast Episode #2 – Digital Voice Assistants</h3>
+          <a href="#" class="text-blue-600 text-sm font-medium flex items-center gap-1 hover:underline">
+            Continue Reading <i class="ri-arrow-right-line"></i>
+          </a>
+          <div class="flex items-center justify-between text-xs text-gray-500 mt-4 border-t pt-3">
+            <span>by Rose Tyler</span>
+            <span class="flex items-center gap-2">
+              <i class="ri-calendar-line"></i> March 6, 2022
+              <i class="ri-chat-3-line ml-2"></i> 0
+            </span>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="bg-white rounded-2xl shadow hover:shadow-lg transition overflow-hidden">
+        <div class="relative">
+          <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/Image_8-600x360.jpeg" alt="Home Center" class="w-full h-72 object-cover transition-transform duration-300 hover:scale-110">
+          
+          <div class="absolute top-4 left-4 bg-white text-center px-3 py-1 rounded-full shadow">
+            <p class="text-xs font-semibold">03<br>Feb</p>
+          </div>
+          
+          <button class="absolute right-4 bottom-4 w-10 h-10 rounded-full flex items-center justify-center bg-white shadow">
+            <i class="ri-arrow-right-line"></i>
+          </button>
+          
+          <span class="absolute bottom-4 left-16 bg-black text-white text-xs px-3 py-1 rounded">Controllers</span>
+        </div>
+        <div class="p-5">
+          <h3 class="font-semibold text-gray-900 mb-2">Interactive Push Notifications in Home Center</h3>
+          <a href="#" class="text-blue-600 text-sm font-medium flex items-center gap-1 hover:underline">
+            Continue Reading <i class="ri-arrow-right-line"></i>
+          </a>
+          <div class="flex items-center justify-between text-xs text-gray-500 mt-4 border-t pt-3">
+            <span>by Rose Tyler</span>
+            <span class="flex items-center gap-2">
+              <i class="ri-calendar-line"></i> February 3, 2022
+              <i class="ri-chat-3-line ml-2"></i> 0
+            </span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-8 items-center justify-items-center mt-16">
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/brand-01.jpeg" alt="Samsung" class="h-50 w-auto">
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/brand-02.jpeg" alt="Dell" class="h-50 w-auto">
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/brand-03.jpeg" alt="Sony" class="h-50 w-auto">
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/brand-04.jpeg" alt="LG" class="h-50 w-auto">
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/brand-05.jpeg" alt="Bose" class="h-50 w-auto">
+  <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/brand-06.jpeg" alt="Asus" class="h-50 w-auto">
+    </div>
+  </section>
+
+ 
+<aside id="loginPanel" class="fixed top-0 right-0 w-96 max-w-full h-full bg-white shadow-2xl transform translate-x-full transition-transform duration-300 z-[9999]">
+  
+  <div class="flex items-center justify-between px-6 py-4 border-b">
+    <h2 class="text-lg font-semibold flex items-center gap-2">
+      <i class="ri-user-line"></i> SIGN IN
+    </h2>
+    <button id="closeLogin" class="text-2xl hover:text-red-500">
+      <i class="ri-close-line"></i>
+    </button>
+  </div>
+
+ 
+  <div class="flex border-b">
+    <button id="loginTab" class="w-1/2 py-2 text-center border-b-2 border-black font-medium">LOGIN</button>
+    <button id="registerTab" class="w-1/2 py-2 text-center text-gray-500 font-medium">REGISTER</button>
+  </div>
+
+  <form id="loginForm" class="p-6 space-y-4">
+    <div>
+      <label class="block text-sm font-medium mb-1">Username or email *</label>
+      <input type="text" class="w-full border rounded-md px-3 py-2 focus:outline-none focus:ring focus:ring-black/30" required>
+    </div>
+    <div>
+      <label class="block text-sm font-medium mb-1">Password *</label>
+      <input type="password" class="w-full border rounded-md px-3 py-2 focus:outline-none focus:ring focus:ring-black/30" required>
+    </div>
+    <div class="flex items-center justify-between">
+      <label class="flex items-center gap-2 text-sm">
+        <input type="checkbox" class="rounded"> Remember me
+      </label>
+      <a href="#" class="text-sm text-gray-500 hover:text-black">Lost your password?</a>
+    </div>
+    <button type="submit" class="w-full bg-black text-white py-2 rounded-md hover:bg-gray-800">Login</button>
+  </form>
+
+  
+  <form id="registerForm" class="p-6 space-y-4 hidden">
+    <div>
+      <label class="block text-sm font-medium mb-1">Username *</label>
+      <input type="text" class="w-full border rounded-md px-3 py-2 focus:outline-none focus:ring focus:ring-black/30" required>
+    </div>
+    <div>
+      <label class="block text-sm font-medium mb-1">Email *</label>
+      <input type="email" class="w-full border rounded-md px-3 py-2 focus:outline-none focus:ring focus:ring-black/30" required>
+    </div>
+    <div>
+      <label class="block text-sm font-medium mb-1">Password *</label>
+      <input type="password" class="w-full border rounded-md px-3 py-2 focus:outline-none focus:ring focus:ring-black/30" required>
+    </div>
+    <button type="submit" class="w-full bg-black text-white py-2 rounded-md hover:bg-gray-800">Register</button>
+  </form>
+</aside>
+
+
+<body class="bg-gray-100">
+
+  
+  <footer class="bg-[rgb(68,68,68)] text-white">
+    
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6 px-8 py-6 border-b border-gray-800">
+      <div class="flex items-center gap-3">
+        <i class="ri-truck-line text-2xl"></i>
+        <div>
+            <p class="font-normal">Free Shipping Order $60</p>
+          <p class="text-sm text-gray-400">Delivery Moves So Quickly</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <i class="ri-refresh-line text-2xl"></i>
+        <div>
+            <p class="font-normal">Easy & Fast Returns</p>
+          <p class="text-sm text-gray-400">30 Days Free Return Policy</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <i class="ri-headphone-line text-2xl"></i>
+        <div>
+            <p class="font-normal">24/7 Customer Support</p>
+          <p class="text-sm text-gray-400">Online Help By Our Agents</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <i class="ri-secure-payment-line text-2xl"></i>
+        <div>
+            <p class="font-normal">100% Secure Payments</p>
+          <p class="text-sm text-gray-400">PayPal / MasterCard / Visa</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="grid md:grid-cols-4 gap-10 px-8 py-12 border-b border-gray-800">
+      
+      <div>
+        <h3 class="font-semibold text-gray-400 mb-4">COMPANY</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-blue-500">About Us</a></li>
+          <li><a href="#" class="hover:text-blue-500">Careers</a></li>
+          <li><a href="#" class="hover:text-blue-500">Affiliates</a></li>
+          <li><a href="#" class="hover:text-blue-500">Blog</a></li>
+        </ul>
+      </div>
+
+      
+      <div>
+        <h3 class="font-semibold text-gray-400 mb-4">SHOP</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-blue-500">Appliances</a></li>
+          <li><a href="#" class="hover:text-blue-500">Gadgets</a></li>
+          <li><a href="#" class="hover:text-blue-500">Wearables</a></li>
+          <li><a href="#" class="hover:text-blue-500">Shop All</a></li>
+        </ul>
+      </div>
+
+      
+      <div>
+        <h3 class="font-semibold text-gray-400 mb-4">SUPPORT</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-blue-500">Contact Us</a></li>
+          <li><a href="#" class="hover:text-blue-500">Returns</a></li>
+          <li><a href="#" class="hover:text-blue-500">Frequently Asked Questions</a></li>
+          <li><a href="#" class="hover:text-blue-500">Privacy</a></li>
+        </ul>
+      </div>
+
+      
+      <div>
+        <h3 class="font-semibold text-gray-400 mb-4">SUBSCRIBE</h3>
+        <p class="text-sm mb-4">Enter your email address to get <span class="underline">$20 off your first order</span></p>
+        <div class="flex">
+          <input type="email" placeholder="Your E-mail Address" class="w-full px-4 py-2 rounded-l bg-white text-gray-800 focus:outline-none">
+          <button class="bg-blue-600 px-5 rounded-r text-white font-semibold hover:bg-blue-700">SEND</button>
+        </div>
+        <div class="flex gap-4 mt-5 text-xl">
+          <i class="ri-facebook-fill hover:text-blue-500 cursor-pointer"></i>
+          <i class="ri-twitter-x-fill hover:text-blue-500 cursor-pointer"></i>
+          <i class="ri-instagram-line hover:text-blue-500 cursor-pointer"></i>
+          <i class="ri-youtube-fill hover:text-blue-500 cursor-pointer"></i>
+          <i class="ri-telegram-fill hover:text-blue-500 cursor-pointer"></i>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6 px-8 py-6 text-sm border-t border-gray-800">
+      <div>
+        <p><span class="font-bold text-white">XSTORE</span></p>
+        <p class="mt-2">
+          <strong>Phone:</strong> 888.312.2456 &nbsp; 
+          <strong>Text:</strong> 200.490.1520 &nbsp; 
+          <strong>Email:</strong> customerservice@8theme.com
+        </p>
+        <p class="mt-1"><strong>Hours:</strong> Monday - Friday 8:30am - 4:45pm EST</p>
+        <p class="mt-2">Copyright © 2024 XStore Theme. Created by 8theme – Premium WordPress WooCommerce Themes.</p>
+      </div>
+      
+      
+      <div class="flex gap-4">
+        <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2024/03/Payment.png" alt="Sage" class="h-6">
+        
+    </div>
+     <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+            class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#0dabdf] text-white flex items-center justify-center shadow-lg hover:bg-black transition-all duration-300 border-4 border-white/80 group">
+      <i class="ri-arrow-up-line text-2xl group-hover:scale-125 transition-transform duration-300"></i>
+    </button>
+  </footer>
+
+
+  <script src="./src/main.js"></script>
+</body>
+</html>

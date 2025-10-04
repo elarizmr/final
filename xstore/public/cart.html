@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XSTORE_Product</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+  
+  <header class="fixed top-0 left-0 w-full z-50 shadow-sm bg-white/70 backdrop-blur-md">
+    <div class="flex items-center justify-between px-6 py-4">
+      <a href="../index.html" class="flex items-center text-2xl font-bold">
+        <span class="text-blue-600">X</span><span class="text-gray-900">STORE</span>
+      </a>
+      <nav class="hidden md:flex items-center space-x-8 text-gray-700 font-medium">
+        <a href="../index.html" class="hover:text-blue-600">Elements</a>
+        <a href="./shop.html" class="hover:text-blue-600">Shop</a>
+        <a href="./order.html" class="hover:text-blue-600">Track Order</a>
+        <a href="./blog.html" class="hover:text-blue-600">Blog</a>
+        <a href="#" class="hover:text-blue-600">About us</a>
+        <a href="./contact.html" class="hover:text-blue-600">Contacts</a>
+        <i class="ri-search-line text-lg cursor-pointer hover:text-blue-600"></i>
+      </nav>
+      <div class="flex items-center space-x-5 text-gray-700">
+        <i class="ri-refresh-line text-xl cursor-pointer hover:text-blue-600"></i>
+        <i class="ri-heart-line text-xl cursor-pointer hover:text-blue-600"></i>
+        <i class="ri-user-line text-xl cursor-pointer hover:text-blue-600"></i>
+        <span class="cursor-pointer hover:text-blue-600">Sign In</span>
+
+       
+        <button onclick="openCart()" 
+                class="bg-blue-600 text-white px-4 py-2 rounded-full flex items-center gap-2 font-medium relative">
+          <i class="ri-shopping-basket-line"></i> Cart 
+          <span id="cartTotal" class="ml-1">$0.00</span>
+          <span id="cartCount" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs px-1 rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+ 
+  <div class="max-w-6xl mx-auto px-6 py-28 grid md:grid-cols-2 gap-10">
+    
+    
+    <div>
+      <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/7_2-1-768x768.jpeg" 
+           alt="Hi-Resolution Bluetooth 4.0 Wireless Speakers"
+           class="rounded-xl shadow-md w-full object-contain">
+      
+      
+      <div class="flex gap-4 mt-6">
+        <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/7_2-1-768x768.jpeg" 
+             class="w-20 h-20 border rounded-lg cursor-pointer hover:border-blue-500">
+        <img src="https://xstore.8theme.com/elementor/demos/minimal-electronics/wp-content/uploads/sites/71/2022/02/28_1-1-768x768.jpeg" 
+             class="w-20 h-20 border rounded-lg cursor-pointer hover:border-blue-500">
+      </div>
+    </div>
+
+    <div class="space-y-5">
+      <h2 class="text-2xl md:text-3xl font-bold text-gray-900">
+        Hi-Resolution Bluetooth 4.0 Wireless Speakers
+      </h2>
+
+      
+      <div class="flex items-center gap-2">
+        <div class="text-yellow-400">
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-fill"></i>
+          <i class="ri-star-line"></i>
+        </div>
+        <p class="text-sm text-gray-500">(1 customer review)</p>
+      </div>
+
+      
+      <p class="text-2xl font-semibold text-blue-600">$320.00</p>
+
+ 
+      <p class="text-sm text-gray-500"><i class="ri-eye-line"></i> 29 people are viewing this product right now</p>
+
+     
+      <p class="text-gray-600 leading-relaxed">
+        This Bluetooth speaker delivers big sound, making it the only music system you’ll need in or out of the house. 
+        Premium materials such as anodized aluminum & durable polymers withstand the rigor of an active lifestyle.
+      </p>
+
+      
+      <div class="flex items-center gap-4 mt-4">
+        
+        <div class="flex items-center border rounded-full">
+          <button class="px-3 py-2 text-gray-600 hover:bg-gray-200">-</button>
+          <span class="px-4">1</span>
+          <button class="px-3 py-2 text-gray-600 hover:bg-gray-200">+</button>
+        </div>
+
+        
+        <button 
+          onclick="handleAddToCart('Hi-Resolution Bluetooth 4.0 Wireless Speakers', 320, this)" 
+          class="flex-1 flex items-center justify-center gap-2 bg-blue-600 text-white px-8 py-3 rounded-full font-medium shadow-md hover:bg-blue-700 transition relative">
+          <span class="btnText"><i class="ri-shopping-cart-2-line"></i> Add To Cart</span>
+          <span class="btnLoader hidden w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
+        </button>
+      </div>
+
+      
+      <div class="flex flex-col gap-3 mt-6 text-sm text-gray-600">
+        <a href="#" class="flex items-center gap-2 hover:text-blue-600">
+          <i class="ri-heart-line"></i> Add to Wishlist
+        </a>
+        <a href="#" class="flex items-center gap-2 hover:text-blue-600">
+          <i class="ri-contrast-2-line"></i> Add to Compare
+        </a>
+      </div>
+
+     
+      <div class="mt-6 text-sm text-gray-500 space-y-1">
+        <p><span class="font-medium">SKU:</span> 1231-1</p>
+        <p><span class="font-medium">Categories:</span> Computer & PC, Wearable Items</p>
+        <p><span class="font-medium">Tags:</span> Headphone, Speaker</p>
+      </div>
+
+      
+      <div class="flex gap-4 mt-6 text-gray-500">
+        <i class="ri-facebook-circle-fill text-xl cursor-pointer hover:text-blue-600"></i>
+        <i class="ri-twitter-x-line text-xl cursor-pointer hover:text-black"></i>
+        <i class="ri-linkedin-box-fill text-xl cursor-pointer hover:text-blue-700"></i>
+        <i class="ri-instagram-line text-xl cursor-pointer hover:text-pink-600"></i>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="overlay" class="fixed inset-0 bg-black/50 hidden z-40" onclick="closeCart()"></div>
+
+  
+  <div id="cartSidebar"
+       class="fixed top-0 right-0 w-80 h-full bg-white shadow-lg transform translate-x-full transition-transform duration-300 z-50 flex flex-col">
+    <div class="p-4 border-b flex justify-between items-center">
+      <h2 class="text-lg font-bold flex items-center gap-2">
+        <i class="ri-shopping-cart-line"></i> CART
+      </h2>
+      <button onclick="closeCart()" class="text-gray-500 hover:text-gray-800 text-2xl">&times;</button>
+    </div>
+    
+    
+    <div id="cartItems" class="flex-1 p-4 space-y-4 overflow-y-auto">
+      <p class="text-gray-500">No products in the cart.</p>
+    </div>
+    
+    
+    <div class="p-4 border-t">
+      <div class="flex justify-between mb-3">
+        <span class="font-semibold">Total:</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button onclick="closeCart()" class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">
+        Return To Shop
+      </button>
+    </div>
+  </div>
+
+  <script src="../src/cart.js"></script>
+</body>
+</html>
